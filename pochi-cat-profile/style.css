@@ -1,0 +1,56 @@
+/* =========================================
+   Pochi the Cat - Main Stylesheet
+   ========================================= */
+
+/* --- General Body Styles --- */
+body {
+    font-family: Georgia, serif;
+    margin: 20px;
+    border-left: 5px solid green; /* Signature green border */
+    padding-left: 15px;
+    background-color: white;
+}
+
+/* --- Typography & Headings --- */
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+p {
+    line-height: 1.5; /* Improved readability */
+}
+
+/* --- Media & Images --- */
+img {
+    float: right;
+    width: 200px;
+    margin-left: 20px;
+    border: 2px solid white;
+}
+
+/* --- Lists --- */
+ol, ul {
+    margin-left: 20px;
+}
+
+/* --- Links --- */
+a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* --- Layout Elements --- */
+hr {
+    margin-top: 20px;
+}
+
+/* --- Footer --- */
+.footer {
+    font-size: 14px;
+    color: gray;
+}
